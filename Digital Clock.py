@@ -14,5 +14,19 @@ try:
         # Clear the screen by printing several newlines:
         print('\n' * 60)
 
-        # Get the current time from the computer's clock:z
-        current
+        # Get the current time from the computer's clock:
+        current_time = time.localtime()
+        hours = str(current_time.tm_hour % 12 or 12)
+        minutes = str(current_time.tm_min).zfill(2)
+        seconds = str(current_time.tm_sec).zfill(2)
+        h_digits = sevseg.getSevSegStr(hours, 2).splitlines()
+        m_digits = sevseg.getSevSegStr(minutes, 2).splitlines()
+        s_digits = sevseg.getSevSegStr(seconds, 2).splitlines()
+        for row in range(3):
+            print(f"{h_digits[row]}  *  {m_digits[row]}  *  {s_digits[row]}")
+        print()
+        print('Press Ctrl-C to quit.')
+        time.sleep(1)
+except KeyboardInterrupt:
+    print('Digital Clock, by Al Sweigart al@inventwithpython.com')
+    sys.exit()
