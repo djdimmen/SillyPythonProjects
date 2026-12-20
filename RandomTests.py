@@ -17,7 +17,7 @@ def bathroomBreak():
     chosenOption = random.choice(breakOptions)
 
     addBuffer()
-    print(AHHHHHHHHHHHHHHHHHH! I  {chosenOption.lower(} in my pants!!!!!.')
+    print(f'AHHHHHHHHHHHHHHHHHH! I {chosenOption.lower()} in my pants!!!!!.')
 
     addBuffer()
 

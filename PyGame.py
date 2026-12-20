@@ -122,7 +122,7 @@ start_time = 0
 score = 0
 running = True
 game_active = False
-bg_music = pygame.mixer.Sound('audio/music.wav')
+bg_music = pygame.mixer.Sound('audio/music.ogg')
 bg_music.set_volume(0.3)
 
 # Player Group
